@@ -13,5 +13,7 @@
 - RecPrmUsrSys (*RecordPermissionUserSystem*): entidad relacional que almacenara los diferentes permisos pertenecientes a un mismo usuario. **Entidad dependiente de PrmUsrSys y UsrSys.**
 - UsrSys (*UserSystem*): entidad encargada de almacenar la informacion de los usuarios del sitema. **Entidad dependiente de RolUsrSys.**
 - PatRec (*PatientRecord*): entidad encargada de almacenar la informacion personal del paciente.
-- SchApp (*ScheduledAppointments*): entidad encargada de llevar los registros de las consultas de los pacientes. **entidad dependiente de PatRec.**
-- DetSchApp (*DetailScheduledAppointments*): entidad encargada de almacenar el detalle perteneciente a las citas e informacion mas detallada del mismo
+- SchApp (*ScheduledAppointments*): entidad encargada de llevar los registros de las consultas de los pacientes. **Entidad dependiente de PatRec.**
+- PatHst (*PatientHistory*): entidad encargada de almacenar la informcion del historial del paciente 
+-PatHstRec (*PatientHistoryRecord*): entidad relacional que almacenara el hitorial del paciente y el id de del historial al cual pertenezca. **Entidad dependiente de PatRec y PatHst.**
+-PatEpd (*PatientEpidemiological*): entidad encargada de llevar el registro epidimiologico del paciente en las consultas donde sea necesario. **Entidad dependiente de SchApp.**
